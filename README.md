@@ -55,7 +55,6 @@ In `ion/src/prime_g2/app_document_store.cpp`, every API 2 named-file write (`OPE
 │   ├── lefony_app_tool.py            # Windows WinUSB app installer & catalog tool
 │   ├── lefony_files_tool.py          # Windows WinUSB API 2/6 file push/pull/list tool
 │   └── read_cpu_fuse.py              # Reads i.MX6ULL OCOTP speed grade fuse
-├── ISSUE_DRAFT_LEFONY.md      # Concise upstream bug/enhancement summary
 ├── LICENSE.md
 └── .gitignore
 ```
